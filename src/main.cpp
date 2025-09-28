@@ -1,5 +1,8 @@
 #include <iostream>
 
+#include <mkdata/mkdata.hpp>
+
 int main() {
-    std::cout << "hello world!" << std::endl;
+    mkdata::channel ch(std::cout);
+    ch << "hello world!\n";
 }
